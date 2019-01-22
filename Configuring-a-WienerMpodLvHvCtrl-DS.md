@@ -29,3 +29,7 @@ polling of SNMP variables that are set by the user.
 These variables are read if ThreadPollingIntervalMsSlow
 has expired or a value has been set. This represents an
 important speedup for the communication with the MPOD.
+
+If everything worked well Jive allows to visualize the crate's attributes:
+
+![tango controls mpod crate attributes](http://www.analogflavor.com/en/wp-content/uploads/2019/01/tango-controls-mpod-crate-attributes.png)
