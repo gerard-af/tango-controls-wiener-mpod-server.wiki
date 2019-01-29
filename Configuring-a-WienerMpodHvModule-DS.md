@@ -20,3 +20,9 @@ If everything went well you should be able to visualize the modules's attributes
 For each channel of the high-voltage module a set of dynamic attributes are created. They allow to control all of it's channels:
 
 ![tango controls mpod channel attributes](http://www.analogflavor.com/en/wp-content/uploads/2019/01/tango-controls-mpod-channel-attributes.png)
+
+The last measured voltages and currents are available as "Spectrum Attributes". They can be visualized as curves with Jive. The time when these values have been measured is not really precise. It is given in the "ChannelMeasurementTimeVector" attribute. The values in this vector are updated every time one of the "MeasurementVoltageVector" or "MesurementCurrentVector" attribute is read.
+
+![tango controls mpod channel voltage measurements](http://www.analogflavor.com/en/wp-content/uploads/2019/01/tango-controls-mpod-channel-measured-voltages.png)
+
+![tango controls mpod channel current measurements](http://www.analogflavor.com/en/wp-content/uploads/2019/01/tango-controls-mpod-channel-measured-currents.png)
